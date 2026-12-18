@@ -1,0 +1,14 @@
+data/
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+*.gz
+*.zip
+*.tar
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
